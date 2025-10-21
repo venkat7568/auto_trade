@@ -1,0 +1,258 @@
+{
+  "config": {
+    "start_date": "2025-10-01",
+    "end_date": "2025-10-07",
+    "initial_capital": 100000.0,
+    "final_capital": 99932.35,
+    "skip_weekends": true,
+    "entry_price": "Opening",
+    "exit_price": "Closing"
+  },
+  "performance": {
+    "initial_capital": 100000.0,
+    "final_capital": 99932.35,
+    "total_pnl": -67.64999999999418,
+    "total_return_pct": -0.06764999999999417,
+    "trading_days": 5,
+    "total_trades": 1,
+    "winning_days": 0,
+    "losing_days": 0,
+    "win_rate": 0.0,
+    "avg_win": 0,
+    "avg_loss": 0,
+    "max_drawdown": 0.06764999999999417,
+    "sharpe_ratio": 0,
+    "best_day": {
+      "date": "2025-10-01",
+      "pnl": 0,
+      "trades": 1
+    },
+    "worst_day": {
+      "date": "2025-10-01",
+      "pnl": 0,
+      "trades": 1
+    }
+  },
+  "daily_summaries": [
+    {
+      "date": "2025-10-01",
+      "capital": 99932.35,
+      "pnl": 0,
+      "trades": 1,
+      "result": {
+        "date": "2025-10-01",
+        "hyperparameters": {
+          "weight_technical": 0.4,
+          "weight_news": 0.35,
+          "weight_story": 0.2,
+          "weight_fundamental": 0.05,
+          "composite_threshold": 70
+        },
+        "capital": {
+          "starting": 100000.0,
+          "ending": 99932.35,
+          "gross_pnl": -37.649999999999864,
+          "net_pnl": -67.64999999999986,
+          "pnl_pct": -0.06764999999999986
+        },
+        "trades": {
+          "executed": 1,
+          "buy_trades": 0,
+          "sell_trades": 1,
+          "winning": 0,
+          "losing": 1,
+          "win_rate": 0.0,
+          "open": 0
+        },
+        "pipeline": {
+          "selected": 5,
+          "rejected_early": 4,
+          "deep_analyzed": 1
+        },
+        "scoring": {
+          "avg_composite": 73.0,
+          "avg_technical": 75.0,
+          "avg_news": 65.0,
+          "avg_story": 80.0,
+          "avg_fundamental": 85.0
+        }
+      }
+    },
+    {
+      "date": "2025-10-02",
+      "capital": 99932.35,
+      "pnl": 0,
+      "trades": 0,
+      "result": {
+        "date": "2025-10-02",
+        "hyperparameters": {
+          "weight_technical": 0.4,
+          "weight_news": 0.35,
+          "weight_story": 0.2,
+          "weight_fundamental": 0.05,
+          "composite_threshold": 70
+        },
+        "capital": {
+          "starting": 99932.35,
+          "ending": 99932.35,
+          "gross_pnl": 0,
+          "net_pnl": 0,
+          "pnl_pct": 0.0
+        },
+        "trades": {
+          "executed": 0,
+          "buy_trades": 0,
+          "sell_trades": 0,
+          "winning": 0,
+          "losing": 0,
+          "win_rate": 0,
+          "open": 0
+        },
+        "pipeline": {
+          "selected": 5,
+          "rejected_early": 3,
+          "deep_analyzed": 2
+        },
+        "scoring": {
+          "avg_composite": 0,
+          "avg_technical": 0,
+          "avg_news": 0,
+          "avg_story": 0,
+          "avg_fundamental": 0
+        }
+      }
+    },
+    {
+      "date": "2025-10-03",
+      "capital": 99932.35,
+      "pnl": 0,
+      "trades": 0,
+      "result": {
+        "date": "2025-10-03",
+        "hyperparameters": {
+          "weight_technical": 0.4,
+          "weight_news": 0.35,
+          "weight_story": 0.2,
+          "weight_fundamental": 0.05,
+          "composite_threshold": 70
+        },
+        "capital": {
+          "starting": 99932.35,
+          "ending": 99932.35,
+          "gross_pnl": 0,
+          "net_pnl": 0,
+          "pnl_pct": 0.0
+        },
+        "trades": {
+          "executed": 0,
+          "buy_trades": 0,
+          "sell_trades": 0,
+          "winning": 0,
+          "losing": 0,
+          "win_rate": 0,
+          "open": 0
+        },
+        "pipeline": {
+          "selected": 5,
+          "rejected_early": 4,
+          "deep_analyzed": 1
+        },
+        "scoring": {
+          "avg_composite": 0,
+          "avg_technical": 0,
+          "avg_news": 0,
+          "avg_story": 0,
+          "avg_fundamental": 0
+        }
+      }
+    },
+    {
+      "date": "2025-10-06",
+      "capital": 99932.35,
+      "pnl": 0,
+      "trades": 0,
+      "result": {
+        "date": "2025-10-06",
+        "hyperparameters": {
+          "weight_technical": 0.4,
+          "weight_news": 0.35,
+          "weight_story": 0.2,
+          "weight_fundamental": 0.05,
+          "composite_threshold": 70
+        },
+        "capital": {
+          "starting": 99932.35,
+          "ending": 99932.35,
+          "gross_pnl": 0,
+          "net_pnl": 0,
+          "pnl_pct": 0.0
+        },
+        "trades": {
+          "executed": 0,
+          "buy_trades": 0,
+          "sell_trades": 0,
+          "winning": 0,
+          "losing": 0,
+          "win_rate": 0,
+          "open": 0
+        },
+        "pipeline": {
+          "selected": 5,
+          "rejected_early": 3,
+          "deep_analyzed": 2
+        },
+        "scoring": {
+          "avg_composite": 0,
+          "avg_technical": 0,
+          "avg_news": 0,
+          "avg_story": 0,
+          "avg_fundamental": 0
+        }
+      }
+    },
+    {
+      "date": "2025-10-07",
+      "capital": 99932.35,
+      "pnl": 0,
+      "trades": 0,
+      "result": {
+        "date": "2025-10-07",
+        "hyperparameters": {
+          "weight_technical": 0.4,
+          "weight_news": 0.35,
+          "weight_story": 0.2,
+          "weight_fundamental": 0.05,
+          "composite_threshold": 70
+        },
+        "capital": {
+          "starting": 99932.35,
+          "ending": 99932.35,
+          "gross_pnl": 0,
+          "net_pnl": 0,
+          "pnl_pct": 0.0
+        },
+        "trades": {
+          "executed": 0,
+          "buy_trades": 0,
+          "sell_trades": 0,
+          "winning": 0,
+          "losing": 0,
+          "win_rate": 0,
+          "open": 0
+        },
+        "pipeline": {
+          "selected": 3,
+          "rejected_early": 2,
+          "deep_analyzed": 1
+        },
+        "scoring": {
+          "avg_composite": 0,
+          "avg_technical": 0,
+          "avg_news": 0,
+          "avg_story": 0,
+          "avg_fundamental": 0
+        }
+      }
+    }
+  ]
+}

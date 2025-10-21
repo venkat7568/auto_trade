@@ -1,0 +1,11 @@
+# Live trading
+python main.py --mode live --capital 100000
+
+# Backtest 3 months
+python main.py --mode backtest --start 2024-07-01 --end 2024-10-01
+
+# Analyze results
+python analyze_results.py backtest_results.json --plot --detailed
+
+
+python main.py --mode backtest --start 2025-10-01 --end 2025-10-07
